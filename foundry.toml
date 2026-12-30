@@ -12,6 +12,22 @@ optimizer = true
 optimizer_runs = 200
 via_ir = true
 
+# Base Mainnet build: same settings with an EVM version Base is known to support.
+# Use with FOUNDRY_PROFILE=base.
+[profile.base]
+src = "contracts"
+test = "contracts/test"
+script = "contracts/script"
+out = "contracts/out-base"
+libs = ["lib"]
+cache_path = "contracts/cache-base"
+solc_version = "0.8.28"
+auto_detect_solc = false
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+
 [rpc_endpoints]
 arc_testnet = "${ARC_TESTNET_RPC_URL}"
 ethereum = "https://ethereum-rpc.publicnode.com"
