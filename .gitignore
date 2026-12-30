@@ -10,3 +10,5 @@ contracts/broadcast/
 contracts/contract-metadata/
 arc-studio-plans/
 AGENTS.md
+contracts/out-base/
+contracts/cache-base/
